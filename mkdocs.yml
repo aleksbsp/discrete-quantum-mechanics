@@ -78,6 +78,7 @@ plugins:
             "Vol 6. Biology, DNA Genetic Code & Ontogenesis": "Том 6. Биология, генетический код ДНК и онтогенез"
             "Vol 7. Computational Architecture & Reversible Registers": "Том 7. Вычислительная архитектура и обратимые регистры"
             "Vol 8. Applied Cuboctahedral Mechanics & Phase Technologies": "Том 8. Прикладная механика кубооктаэдра и фазовые технологии"
+            "ru/ship-hull-dqm-plan-ru.md": "Обводы корпуса судна"
 
 markdown_extensions:
   - admonition
